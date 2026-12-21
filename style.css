@@ -97,9 +97,12 @@ code {
 }
 
 .navbar {
-  max-width: var(--max-w);
+   max-width: 100%;
+width: 100%;
+margin: 0;
+ 
   height: var(--header-h);
-  margin: 0 auto;
+ 
   padding: 0 24px;
   display: flex;
   justify-content: space-between;
@@ -1896,4 +1899,25 @@ body.modal-open {
     transform: none;
     transition: none;
   }
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.container,
+.site-container,
+.main-container {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
 }
