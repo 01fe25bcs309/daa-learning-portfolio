@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUDHA · DAA Learning Portfolio</title>
+  <meta name="description" content="Design and Analysis of Algorithms (26ECSC205 / 26ECAC204) Academic Learning Portfolio by SUDHA (01FE25BCS309), KLE Technological University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================== STICKY NAVIGATION ======================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="logo" aria-label="SUDHA DAA Portfolio Home">
+        SUDHA<span>.</span>daa
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li class="nav-dropdown" id="selfLearningDropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="dropdownToggle" aria-expanded="false" aria-haspopup="true">
+            Self Learning <span class="chevron" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu" id="dropdownMenu" role="menu">
+            <li role="none"><a href="#theory" role="menuitem" class="dropdown-item">Theory</a></li>
+            <li role="none"><a href="#lab" role="menuitem" class="dropdown-item">Laboratory</a></li>
+          </ul>
+        </li>
+        <li><a href="#hostelnexus" class="nav-link">Open-Ended Experiment</a></li>
+        <li><a href="#reflections" class="nav-link">Reflections</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======================== HOME / HERO ======================== -->
+    <section id="home" class="hero-wrapper">
+      <div class="hero">
+        <div class="hero-content reveal">
+          <p class="eyebrow">DESIGN &amp; ANALYSIS OF ALGORITHMS · SEMESTER III · 2026–27</p>
+          <h1>Design.<br><span>Analyse.</span><br>Innovate.</h1>
+          <p class="hero-subtitle">
+            My journey through algorithmic thinking, problem-solving and practical implementation.
+          </p>
+          <div class="hero-meta">
+            <span><strong>SUDHA</strong></span>
+            <span class="meta-dot" aria-hidden="true">·</span>
+            <span>KLE Technological University</span>
+            <span class="meta-dot" aria-hidden="true">·</span>
+            <span>School of CSE &amp; CSE-AI</span>
+          </div>
+          <div class="hero-buttons">
+            <a href="#theory" class="primary-btn">Explore My Learning</a>
+            <a href="#hostelnexus" class="secondary-btn">Explore Open-Ended Project</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="decorative-circle"></div>
+          <div class="decorative-ring"></div>
+          <svg class="botanical-sprig" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M60 106C60 74 62 42 74 16" stroke="#52634D" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M61 86C44 82 32 70 28 56C43 56 56 64 61 86Z" fill="#A9B49A" fill-opacity="0.45" stroke="#52634D" stroke-width="1.3"/>
+            <path d="M62 66C78 62 90 52 94 38C79 38 66 46 62 66Z" fill="#A9B49A" fill-opacity="0.45" stroke="#52634D" stroke-width="1.3"/>
+            <path d="M65 46C50 42 40 32 38 20C51 20 62 28 65 46Z" fill="#E5EBDD" stroke="#52634D" stroke-width="1.3"/>
+            <circle cx="74" cy="16" r="3" fill="#52634D"/>
+          </svg>
+          <div class="portfolio-card">
+            <p class="card-kicker">ACADEMIC PORTFOLIO</p>
+            <h2>Algorithmic<br>Foundations</h2>
+            <div class="card-line"></div>
+            <div class="card-stats">
+              <div>
+                <strong>07</strong>
+                <small>Theory</small>
+              </div>
+              <div>
+                <strong>04</strong>
+                <small>Lab Reports</small>
+              </div>
+              <div>
+                <strong>01</strong>
+                <small>Project</small>
+              </div>
+            </div>
+            <div class="card-line"></div>
+            <small>26ECSC205 / 26ECAC204</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Student Strip -->
+      <div class="student-strip" aria-label="Student identification summary">
+        <div class="student-strip-inner">
+          <div>
+            <small>STUDENT</small>
+            <h3>SUDHA</h3>
+          </div>
+          <div>
+            <small>USN</small>
+            <h3>01FE25BCS309</h3>
+          </div>
+          <div>
+            <small>ROLL NUMBER</small>
+            <h3>528</h3>
+          </div>
+          <div>
+            <small>COURSE CODE</small>
+            <h3>26ECSC205 / 26ECAC204</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Three Overview Cards -->
+      <div class="section overview-section">
+        <div class="overview-grid reveal">
+          <a href="#theory" class="overview-card">
+            <span class="overview-index">01</span>
+            <h3>Theory</h3>
+            <p>Understanding algorithm design strategies, mathematical analysis and problem-solving.</p>
+            <span class="overview-link">Browse 7 Topics →</span>
+          </a>
+          <a href="#lab" class="overview-card">
+            <span class="overview-index">02</span>
+            <h3>Laboratory</h3>
+            <p>Implementing algorithms and exploring their practical behaviour through programming.</p>
+            <span class="overview-link">View Lab Reports →</span>
+          </a>
+          <a href="#hostelnexus" class="overview-card overview-card-featured">
+            <span class="overview-index">03</span>
+            <h3>Open-Ended Experiment</h3>
+            <p>HostelNexus – Smart Hostel Management System.</p>
+            <span class="overview-link">Launch Live Demo →</span>
+          </a>
+        </div>
+
+        <!-- Purpose of Portfolio -->
+        <div class="purpose-box reveal">
+          <p class="eyebrow">PURPOSE OF THIS PORTFOLIO</p>
+          <p class="purpose-text">
+            This portfolio documents my structured learning in <strong>Design and Analysis of Algorithms</strong> during Semester III at KLE Technological University. It brings together theoretical study notes, laboratory implementations and experiments, and the collaborative open-ended project <em>HostelNexus</em>—preserving original concepts, worked examples, complexity analyses, and interactive demonstrations in one cohesive academic archive.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT ME ======================== -->
+    <section id="about" class="section-band">
+      <div class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">STUDENT PROFILE</p>
+          <h2>About Me</h2>
+          <p class="section-subtitle">Academic background and motivation for studying algorithms.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              I am <strong>SUDHA</strong>, a 2nd Year B.E. Computer Science and Engineering student at <strong>KLE Technological University</strong>, School of CSE &amp; CSE-AI. My academic interests center around programming, logical thinking, algorithm design, and structured problem-solving.
+            </p>
+            <p>
+              Through the <em>Design and Analysis of Algorithms</em> course, I am building a deeper appreciation for how mathematical reasoning shapes efficient software—from analyzing recurrence relations with the Master's Theorem to exploring how divide-and-conquer, backtracking, probabilistic structures, string-matching heuristics, and graph algorithms solve practical problems.
+            </p>
+            <p>
+              I enjoy connecting classroom concepts with real-world applications through hands-on experimentation, careful dry runs, and clean code organization.
+            </p>
+
+            <blockquote class="quote-card">
+              “An algorithm must be seen to be believed — elegance lies in clarity, correctness, and thoughtful analysis of how work grows with scale.”
+              <cite>— Algorithmic Thinking Reflection</cite>
+            </blockquote>
+          </div>
+
+          <aside class="profile-card reveal" aria-label="Student academic details">
+            <div class="profile-card-header">
+              <div class="profile-monogram" aria-hidden="true">S</div>
+              <div>
+                <h3>SUDHA</h3>
+                <p>2nd Year B.E. · Semester III</p>
+              </div>
+            </div>
+            <dl class="profile-list">
+              <div><dt>Name</dt><dd>SUDHA</dd></div>
+              <div><dt>USN</dt><dd>01FE25BCS309</dd></div>
+              <div><dt>Roll Number</dt><dd>528</dd></div>
+              <div><dt>Programme</dt><dd>B.E. Computer Science and Engineering</dd></div>
+              <div><dt>University</dt><dd>KLE Technological University</dd></div>
+              <div><dt>Department</dt><dd>School of CSE &amp; CSE-AI</dd></div>
+              <div><dt>Course</dt><dd>Design and Analysis of Algorithms</dd></div>
+              <div><dt>Course Code</dt><dd>26ECSC205 / 26ECAC204</dd></div>
+              <div><dt>Semester</dt><dd>III</dd></div>
+              <div><dt>Academic Year</dt><dd>2026–27</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SELF LEARNING – THEORY ======================== -->
+    <section id="theory" class="section-band section-tinted">
+      <div class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">PART A · SELF LEARNING</p>
+          <h2>Theory Topics</h2>
+          <p class="section-subtitle">
+            Seven core algorithmic topics curated from my course study material. Select any card to read the complete structured learning page with concepts, worked examples, complexity analysis, and takeaways.
+          </p>
+        </div>
+
+        <div class="topic-grid" id="theoryGrid" aria-live="polite">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SELF LEARNING – LABORATORY ======================== -->
+    <section id="lab" class="section-band">
+      <div class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">PART B · SELF LEARNING</p>
+          <h2>Laboratory Experiments</h2>
+          <p class="section-subtitle">
+            Practical laboratory studies from the source material, kept distinct from the Theory section. Click any experiment card to view its problem statement, algorithm, C++ program, sample input/output, complexity analysis, and result.
+          </p>
+        </div>
+
+        <div class="source-note reveal">
+          <strong>Source Note:</strong> The original academic file (<code>daa.sample.txt</code>) includes complete laboratory write-ups for <strong>Lab 01</strong> (Strassen's Matrix Multiplication), <strong>Lab 04</strong> (Skip Lists vs AVL Tree), <strong>Lab 05</strong> (Boyer–Moore Pattern Matching), and <strong>Lab 06</strong> (TSP using Branch and Bound). Inline C++ source code is present for Lab 05 and Lab 06; Lab 01 and Lab 04 reference external source files (<code>Strassen_Matrix_Multiplication.cpp</code> and <code>SkipList_vs_AVL.cpp</code>) which are not bundled in this folder, so no unverified code has been fabricated.
+        </div>
+
+        <div class="topic-grid lab-grid" id="labGrid" aria-live="polite">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== OPEN-ENDED EXPERIMENT: HOSTELNEXUS ======================== -->
+    <section id="hostelnexus" class="section-band section-tinted">
+      <div class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">OPEN-ENDED EXPERIMENT · ALGORITHMS LAB</p>
+          <h2>HostelNexus – Smart Hostel Management System</h2>
+          <p class="section-subtitle">
+            Applying data structures and algorithms to organize student registration, records, searching, sorting, room allocation, occupancy tracking, and campus navigation.
+          </p>
+        </div>
+
+        <!-- A. Introduction & B. Problem Statement -->
+        <div class="project-duo reveal">
+          <article class="content-panel">
+            <span class="panel-label">A · PROJECT INTRODUCTION</span>
+            <h3>Overview of HostelNexus</h3>
+            <p>
+              <strong>HostelNexus</strong> is a smart hostel management demonstration that models everyday hostel administration tasks in an organized, algorithmic way. It brings together student registration, student record maintenance, room allocation, searching by ID, sorting by academic marks, occupancy tracking, and campus route finding within a unified interactive system.
+            </p>
+            <p>
+              By translating administrative operations into clear data structures and algorithmic procedures, HostelNexus illustrates how classroom concepts support structured, reliable information management.
+            </p>
+          </article>
+
+          <article class="content-panel">
+            <span class="panel-label">B · PROBLEM STATEMENT</span>
+            <h3>The Challenge</h3>
+            <blockquote class="problem-quote">
+              “Hostel administrators need an organized way to register students, maintain room records, allocate available accommodation according to basic eligibility rules and retrieve student or room information efficiently. Manual registers and sequential checking can increase the effort required for these operations. HostelNexus demonstrates how suitable data structures and algorithms can organize these tasks.”
+            </blockquote>
+          </article>
+        </div>
+
+        <!-- C. Objectives -->
+        <article class="content-panel reveal">
+          <span class="panel-label">C · OBJECTIVES</span>
+          <h3>Project Objectives</h3>
+          <ul class="objectives-grid">
+            <li>Organize student information.</li>
+            <li>Register and maintain student records.</li>
+            <li>Search student information efficiently.</li>
+            <li>Sort student marks.</li>
+            <li>Allocate available hostel rooms.</li>
+            <li>Display room occupancy.</li>
+            <li>Demonstrate graph traversal for campus navigation.</li>
+            <li>Understand the practical application of algorithmic concepts.</li>
+          </ul>
+        </article>
+
+        <!-- D. Team Members -->
+        <div class="team-section reveal">
+          <div class="subheading-row">
+            <span class="panel-label">D · TEAM MEMBERS</span>
+            <h3>Project Team</h3>
+          </div>
+          <div class="team-grid">
+            <div class="team-card">
+              <div class="team-avatar">S</div>
+              <h4>Sudha</h4>
+              <p class="team-meta">USN: 01FE25BCS309</p>
+              <p class="team-meta">Roll No: 528</p>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar">K</div>
+              <h4>Karuna V Hiregoudar</h4>
+              <p class="team-meta">USN: 01FE25BCS306</p>
+              <p class="team-meta">Roll No: 525</p>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar">A</div>
+              <h4>Aishwarya Kattimani</h4>
+              <p class="team-meta">USN: 01FE25BCS300</p>
+              <p class="team-meta">Roll No: 519</p>
+            </div>
+            <div class="team-card">
+              <div class="team-avatar">Sh</div>
+              <h4>Shakuntala</h4>
+              <p class="team-meta">USN: 01FE25BCS303</p>
+              <p class="team-meta">Roll No: 522</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- E. Concepts and Algorithms (Verified from actual source code) -->
+        <article class="content-panel reveal">
+          <span class="panel-label">E · CONCEPTS AND ALGORITHMS</span>
+          <h3>Verified Implementation Concepts</h3>
+          <p class="panel-intro">
+            The table below documents only the data structures and algorithms verified directly in the working HostelNexus implementation inside this portfolio:
+          </p>
+
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Concept / Algorithm</th>
+                  <th>Why Used</th>
+                  <th>How It Works Here</th>
+                  <th>Role in System</th>
+                  <th>Complexity</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Arrays of Objects</strong><br><small>Data Structure</small></td>
+                  <td>Provides clean, sequential in-memory storage for student and room records.</td>
+                  <td>Stores student records (<code>id, name, marks, room</code>) and room records (<code>id, capacity, students</code>).</td>
+                  <td>Student record management and room inventory tracking.</td>
+                  <td><span class="badge">Space O(n + r)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Linear Search</strong><br><small>Searching</small></td>
+                  <td>Simple and reliable lookup on an unsorted student list.</td>
+                  <td>Scans <code>hostelStudents</code> sequentially using exact Student ID matching.</td>
+                  <td>Retrieves matching student details and validates duplicate IDs.</td>
+                  <td><span class="badge">Time O(n)</span> <span class="badge">Space O(1)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Selection Sort</strong><br><small>Sorting</small></td>
+                  <td>Demonstrates an in-place comparison-based sorting strategy clearly.</td>
+                  <td>Repeatedly selects the student with the highest marks from the unsorted portion and swaps it to the front.</td>
+                  <td>Orders student records by marks in descending order without altering original registration order.</td>
+                  <td><span class="badge">Time Θ(n²)</span> <span class="badge">Space O(n) copy</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Greedy Room Allocation</strong><br><small>Greedy Strategy</small></td>
+                  <td>Makes the immediate best feasible choice to fill available capacity quickly.</td>
+                  <td>Iterates through registered students and assigns each to the first room whose occupied count is below capacity.</td>
+                  <td>Automates room assignment while preventing over-allocation.</td>
+                  <td><span class="badge">Time O(n · r)</span> <span class="badge">Space O(1) aux</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Breadth-First Search (BFS)</strong><br><small>Graph Traversal</small></td>
+                  <td>Guarantees the minimum-edge path in an unweighted graph.</td>
+                  <td>Uses an adjacency-list campus graph, a FIFO queue of paths, and a visited <code>Set</code> to explore locations level by level.</td>
+                  <td>Computes the shortest route between any two campus locations.</td>
+                  <td><span class="badge">Time O(V + E)</span> <span class="badge">Space O(V)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="honesty-note">
+            <strong>Implementation Verification Note:</strong> Additional structures mentioned in the standalone C++ report draft inside <code>daa.sample.txt</code> (Hash Table, Trie, AVL Tree, Binary Search Tree, Dijkstra’s Algorithm, and Kruskal’s Algorithm) are not claimed as implemented here because the corresponding C++ source files are not included in this repository. Only the verified algorithms running in the live demonstration below are listed above.
+          </p>
+        </article>
+
+        <!-- F. Project Workflow Diagram -->
+        <article class="content-panel reveal">
+          <span class="panel-label">F · PROJECT WORKFLOW</span>
+          <h3>End-to-End System Flow</h3>
+          <div class="workflow-diagram" role="list" aria-label="HostelNexus project workflow">
+            <div class="workflow-step" role="listitem"><span>1</span><strong>Student Registration</strong></div>
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+            <div class="workflow-step" role="listitem"><span>2</span><strong>Record Management</strong></div>
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+            <div class="workflow-step" role="listitem"><span>3</span><strong>Searching</strong></div>
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+            <div class="workflow-step" role="listitem"><span>4</span><strong>Sorting</strong></div>
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+            <div class="workflow-step" role="listitem"><span>5</span><strong>Room Allocation</strong></div>
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+            <div class="workflow-step" role="listitem"><span>6</span><strong>Occupancy Display</strong></div>
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+            <div class="workflow-step" role="listitem"><span>7</span><strong>Campus Navigation</strong></div>
+          </div>
+        </article>
+
+        <!-- ======================== INTERACTIVE LIVE DEMONSTRATION ======================== -->
+        <div class="demo-shell reveal" id="hostelDemoSection">
+          <div class="demo-header">
+            <div>
+              <p class="eyebrow eyebrow-light">INTERACTIVE LIVE DEMONSTRATION</p>
+              <h3>HostelNexus Sandbox</h3>
+              <p>Interact directly with student registration, ID searching, Selection Sort, Greedy room allocation, occupancy tracking, and BFS campus navigation. Preloaded entries are clearly marked <em>demonstration data</em>.</p>
+            </div>
+            <span class="demo-pill">Client-Side · Live JS</span>
+          </div>
+
+          <!-- Occupancy Summary KPIs -->
+          <div class="kpi-grid" aria-label="Hostel occupancy statistics">
+            <div class="kpi-card">
+              <small>Registered Students</small>
+              <strong id="kpiStudents">4</strong>
+            </div>
+            <div class="kpi-card">
+              <small>Total Rooms</small>
+              <strong id="kpiTotalRooms">4</strong>
+            </div>
+            <div class="kpi-card">
+              <small>Total Beds</small>
+              <strong id="kpiTotalBeds">10</strong>
+            </div>
+            <div class="kpi-card">
+              <small>Occupied Beds</small>
+              <strong id="kpiOccupiedBeds">0</strong>
+            </div>
+            <div class="kpi-card">
+              <small>Available Beds</small>
+              <strong id="kpiAvailableBeds">10</strong>
+            </div>
+          </div>
+
+          <div class="demo-grid">
+            <!-- Feature 1: Student Registration -->
+            <section class="demo-card" aria-labelledby="demoRegHeading">
+              <div class="demo-card-head">
+                <h4 id="demoRegHeading">1. Student Registration</h4>
+                <span class="badge">Validation</span>
+              </div>
+              <form id="registerForm" novalidate>
+                <div class="form-row">
+                  <div class="field-group">
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId" placeholder="e.g., 105" autocomplete="off">
+                  </div>
+                  <div class="field-group">
+                    <label for="studentName">Student Name</label>
+                    <input type="text" id="studentName" placeholder="e.g., Priya Nair" autocomplete="off">
+                  </div>
+                  <div class="field-group">
+                    <label for="studentMarks">Marks (0–100)</label>
+                    <input type="number" id="studentMarks" min="0" max="100" step="1" placeholder="e.g., 88">
+                  </div>
+                </div>
+                <button type="submit" class="primary-btn demo-btn">Register Student</button>
+              </form>
+              <div id="registerMsg" class="demo-feedback" role="status" aria-live="polite"></div>
+            </section>
+
+            <!-- Feature 3: Search Student -->
+            <section class="demo-card" aria-labelledby="demoSearchHeading">
+              <div class="demo-card-head">
+                <h4 id="demoSearchHeading">3. Search Student by ID</h4>
+                <span class="badge">Linear · O(n)</span>
+              </div>
+              <form id="searchForm" novalidate>
+                <div class="form-row form-row-inline">
+                  <div class="field-group field-grow">
+                    <label for="findId">Student ID</label>
+                    <input type="text" id="findId" placeholder="Enter ID (e.g., 101)" autocomplete="off">
+                  </div>
+                  <button type="submit" class="primary-btn demo-btn">Search</button>
+                </div>
+              </form>
+              <div id="searchMsg" class="demo-feedback" role="status" aria-live="polite"></div>
+            </section>
+          </div>
+
+          <!-- Feature 2: Student Records -->
+          <section class="demo-card" aria-labelledby="demoRecordsHeading">
+            <div class="demo-card-head">
+              <div>
+                <h4 id="demoRecordsHeading">2. Student Records</h4>
+                <small class="demo-hint">Rows 101–104 are sample demonstration records loaded initially.</small>
+              </div>
+              <span class="badge" id="recordCountBadge">4 records</span>
+            </div>
+            <div class="table-scroll" id="studentTableWrap"></div>
+          </section>
+
+          <div class="demo-grid">
+            <!-- Feature 4: Selection Sort -->
+            <section class="demo-card" aria-labelledby="demoSortHeading">
+              <div class="demo-card-head">
+                <h4 id="demoSortHeading">4. Selection Sort (Descending)</h4>
+                <span class="badge">Θ(n²) Time</span>
+              </div>
+              <p class="demo-desc">
+                Repeatedly finds the maximum marks in the unsorted subarray and places it in its correct sorted position without mutating original registration order.
+              </p>
+              <button type="button" class="primary-btn demo-btn" id="sortBtn">Run Selection Sort</button>
+              <div id="sortResult" class="demo-output"></div>
+            </section>
+
+            <!-- Feature 5: Greedy Room Allocation -->
+            <section class="demo-card" aria-labelledby="demoAllocHeading">
+              <div class="demo-card-head">
+                <h4 id="demoAllocHeading">5. Greedy Room Allocation</h4>
+                <span class="badge">O(n · r)</span>
+              </div>
+              <p class="demo-desc">
+                Assigns each registered student to the first available room with remaining bed capacity, preventing over-allocation.
+              </p>
+              <div class="btn-group">
+                <button type="button" class="primary-btn demo-btn" id="allocateBtn">Allocate Rooms</button>
+                <button type="button" class="secondary-btn demo-btn" id="resetRoomsBtn">Reset Allocation</button>
+              </div>
+              <div id="allocationMsg" class="demo-feedback" role="status" aria-live="polite"></div>
+            </section>
+          </div>
+
+          <!-- Feature 6: Room Occupancy -->
+          <section class="demo-card" aria-labelledby="demoRoomsHeading">
+            <div class="demo-card-head">
+              <h4 id="demoRoomsHeading">6. Room Occupancy</h4>
+              <span class="badge">Live Status</span>
+            </div>
+            <div id="roomDisplay" class="room-grid"></div>
+          </section>
+
+          <!-- Feature 7: Campus Navigation – BFS -->
+          <section class="demo-card" aria-labelledby="demoBfsHeading">
+            <div class="demo-card-head">
+              <h4 id="demoBfsHeading">7. Campus Navigation — Breadth-First Search (BFS)</h4>
+              <span class="badge">O(V + E)</span>
+            </div>
+            <p class="demo-desc">
+              Select a starting point and destination to compute the shortest route (fewest edges) across the unweighted campus graph using BFS.
+            </p>
+            <div class="bfs-layout">
+              <div class="bfs-controls">
+                <div class="field-group">
+                  <label for="bfsStart">Starting Location</label>
+                  <select id="bfsStart"></select>
+                </div>
+                <div class="field-group">
+                  <label for="bfsEnd">Destination</label>
+                  <select id="bfsEnd"></select>
+                </div>
+                <button type="button" class="primary-btn demo-btn" id="bfsBtn">Find Route</button>
+                <div id="bfsResult" class="demo-feedback" role="status" aria-live="polite"></div>
+              </div>
+
+              <div class="bfs-graph-box" aria-label="Interactive campus graph diagram">
+                <svg id="campusSvg" viewBox="0 0 540 240" width="100%" height="240" role="img" aria-label="Campus locations connected by paths">
+                  <!-- Edges rendered by script.js -->
+                  <g id="campusEdges"></g>
+                  <!-- Nodes rendered by script.js -->
+                  <g id="campusNodes"></g>
+                </svg>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- G. Results & H. Conclusion -->
+        <div class="project-duo reveal">
+          <article class="content-panel">
+            <span class="panel-label">G · RESULTS</span>
+            <h3>Demonstrated Functionality &amp; Limitations</h3>
+            <p><strong>What works:</strong></p>
+            <ul class="clean-list">
+              <li>Validated student registration with duplicate ID prevention and live record updates.</li>
+              <li>Exact ID lookup using linear search with clear found/not-found feedback.</li>
+              <li>Selection Sort displaying students ranked by marks in descending order.</li>
+              <li>Greedy room allocation respecting room capacities, plus instant reset and live bed occupancy counters.</li>
+              <li>Dynamic BFS route computation across six campus locations with visual path highlighting.</li>
+            </ul>
+            <p class="mt-sm"><strong>Current limitations:</strong></p>
+            <ul class="clean-list">
+              <li>Data is stored in browser memory only and resets on page reload (no persistent database).</li>
+              <li>Room capacities and campus graph connections are predefined for demonstration.</li>
+              <li>Campus navigation computes shortest unweighted hops rather than weighted physical distances.</li>
+            </ul>
+          </article>
+
+          <article class="content-panel">
+            <span class="panel-label">H · CONCLUSION</span>
+            <h3>Project Conclusion</h3>
+            <p>
+              Developing <strong>HostelNexus</strong> gave our team practical experience in translating a real-world administrative workflow into clean data structures and algorithms. Instead of studying arrays, searching, Selection Sort, greedy strategies, and BFS in isolation, we saw how each technique solves a concrete subproblem inside a single cohesive application.
+            </p>
+            <p>
+              The project also reinforced the importance of input validation, edge-case testing (such as duplicate IDs, full room capacity, and same-node BFS queries), and honest documentation of both capabilities and limitations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== REFLECTIONS ======================== -->
+    <section id="reflections" class="section-band">
+      <div class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">COURSE REFLECTION</p>
+          <h2>Reflections</h2>
+          <p class="section-subtitle">Personal insights from studying, implementing, and applying algorithms during Semester III.</p>
+        </div>
+
+        <div class="reflection-grid reveal">
+          <article class="reflection-card">
+            <h3>My Learning Experience</h3>
+            <p>
+              Studying Design and Analysis of Algorithms reshaped how I think about solving problems. I learned to analyze time and space complexity using recurrence relations and asymptotic notation, compare different algorithm design paradigms, and evaluate how searching, sorting, graph algorithms, and data structures behave as inputs grow. Writing and tracing C++ implementations alongside pseudocode helped make abstract ideas concrete.
+            </p>
+          </article>
+
+          <article class="reflection-card">
+            <h3>Laboratory Experience</h3>
+            <p>
+              The laboratory component bridged the gap between textbook derivations and working programs. Testing boundary cases, comparing Brute Force against Boyer–Moore or Branch and Bound, and examining how Strassen's recursion overhead behaves on small matrices showed me that theoretical efficiency and practical runtime both matter when engineering software.
+            </p>
+          </article>
+
+          <article class="reflection-card">
+            <h3>Open-Ended Experiment Experience</h3>
+            <p>
+              Building <em>HostelNexus</em> demonstrated how even straightforward algorithms—linear search, Selection Sort, greedy allocation, and BFS—can organize a realistic hostel management problem cleanly when combined thoughtfully. Working as a team also taught me the value of clear module boundaries, verification, and transparent reporting.
+            </p>
+          </article>
+        </div>
+
+        <div class="project-duo reveal mt-md">
+          <article class="content-panel">
+            <span class="panel-label">KEY TAKEAWAYS</span>
+            <h3>What I Will Carry Forward</h3>
+            <ul class="clean-list">
+              <li>Understanding algorithm efficiency and how growth rates impact scalability.</li>
+              <li>Selecting suitable data structures based on the operations a problem demands.</li>
+              <li>Analysing and comparing different algorithmic approaches before coding.</li>
+              <li>Writing structured, readable, and well-tested C++ programs.</li>
+              <li>Applying theoretical algorithms to practical, everyday problems.</li>
+            </ul>
+          </article>
+
+          <article class="content-panel">
+            <span class="panel-label">FUTURE IMPROVEMENTS</span>
+            <h3>Realistic Next Steps</h3>
+            <ul class="clean-list">
+              <li>Adding persistent storage (e.g., file I/O or a database) so hostel records remain saved across sessions.</li>
+              <li>Integrating weighted campus routes with Dijkstra’s algorithm for distance-aware navigation.</li>
+              <li>Implementing indexed lookups (such as a hash table or balanced BST) to scale student search beyond linear time.</li>
+              <li>Supporting configurable room types and eligibility filters in the allocation module.</li>
+              <li>Adding recorded benchmark plots for Lab 01, Lab 04, Lab 05, and Lab 06 after running them on consistent hardware.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== TOPIC / LAB DETAIL MODAL ======================== -->
+  <div class="modal-backdrop" id="topicModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modalKicker">PART A · THEORY</span>
+          <h2 id="modalTitle">Topic Title</h2>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close topic details">✕</button>
+      </div>
+      <div class="modal-meta" id="modalMeta"></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="secondary-btn" id="modalPrevBtn">← Previous</button>
+        <button type="button" class="primary-btn" id="modalNextBtn">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== BACK TO TOP ======================== -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-title">Design. Analyse. Innovate.</p>
+      <p class="footer-sub">
+        SUDHA · USN: 01FE25BCS309 · Roll No: 528<br>
+        Design and Analysis of Algorithms (26ECSC205 / 26ECAC204) · Semester III · 2026–27<br>
+        KLE Technological University · School of CSE &amp; CSE-AI
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
